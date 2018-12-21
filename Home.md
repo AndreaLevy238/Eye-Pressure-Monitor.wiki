@@ -2,7 +2,7 @@
 
 The Mobile Application is possible due to an IOIO board. It can be purchased from SparkFun Electronics who also provides some additional documentation for the board. The board can be used for both PC and mobile applications. For PC applications the board is plugged indirectly through the USB port. The board consists of 46 GPIO Pins as well as 3 GND pins, a 5V pin, a 3.3V Pin, and a Vin pin, and an LED. The circled GPIO pins on the diagram can support a 5V input while the rest of the pins are only able to support a 3.3V input. The LED can be used as a normal digital output in most cases. It is used in the bootloader mode to indicate entry into bootloader mode. Below is a picture of the board with no pins connected.
 
-![IOIO-OTG](readme_img/IOIOboard.jpg)
+![IOIO-OTG](https://github.com/AndreaLevy238/Eye-Pressure-Monitor/blob/master/readme_img/IOIOboard.jpg)
 Figure 1: IOIO-OTG Board with no connections
 
 The MCLR and BOOT pins are only used to upgrade the firmware. The firmware is loaded onto the board via IOIOdude. The IOIOdude software loads any firmware onto the board when the board is in bootloader mode. In this project, the standard IOIO firmware was used that was compatible with Android Studio 3.
