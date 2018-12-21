@@ -1,0 +1,6 @@
+The Eye Pressure monitor is a board that takes the frequency of a waveform. This is the calculation that I am taking from the board in order to get a frequency measurement of a given waveform. Each of these frequencies is given by a 16-bit number. Thus, the frequency given is taken from the reading of two UART cycles. Since this is a small amount of data, the speed of UART is not an issue for receiving real-time information.
+
+I redesigned the firmware of the board to work to better work with a mobile application. I changed the output of the board to only be the number of ticks collected in 500 microseconds. This is outputted immediately so the phone can read the most output from the board as possible. Although this is a lot of bits to be outputted, this makes sure that only one type of information is outputted to the board so that the bits coming into the board only has one possible interpretation, which is the number of ticks. The only thing the Frequency-Counter does is output the bits of the counter to the board. The following picture shows the Frequency Counter.
+
+![Frequency Counter](https://github.com/AndreaLevy238/Eye-Pressure-Monitor/blob/master/readme_img/FrequencyCounter.jpg)
+Figure 2: Frequency Counter Attached to a Function Generator
